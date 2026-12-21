@@ -21,3 +21,13 @@ Group Order Split helps 2 to 6 friends make one shared order from an online stor
 3. Ask a teammate to review and approve the pull request. She merges it into main. Never merge your own pull request.
 
 ## Team
+
+Khalid Sultan Al-Saadoun (GitHub: Khalid-sdn) did this project alone and covered all 4 roles:
+
+Product Owner: Khalid Sultan Al-Saadoun
+
+Software Developer: Khalid Sultan Al-Saadoun
+
+QA Tester: Khalid Sultan Al-Saadoun
+
+QA Engineer: Khalid Sultan Al-Saadoun
